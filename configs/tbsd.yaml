@@ -50,7 +50,7 @@ system:
   material:
     n_output_dims: 3
     color_activation: sigmoid
-    requires_normal: true
+    requires_normal: false
 
   background_type: "neural-environment-map-background"
   background:
