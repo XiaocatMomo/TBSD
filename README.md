@@ -20,4 +20,3 @@ python launch.py --config configs/tbsd.yaml --train --gpu 2 system.prompt_proces
 
 ```
 
-We will make the complete code available after the paper is accepted.
